@@ -106,6 +106,15 @@ blake3 = "5ee618f79406b2de15ee41ae1818ad9ef4c5ca0ba54809a2a654606845ae555a"
 source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:rtw89/rtw8922a_fw-4.bin"
 license = "realtek-rtw89"
 
+[firmware.rtw8852b_fw]
+vendor = "realtek"
+family = "rtw89"
+file = "realtek/rtw89/rtw8852b_fw.bin"
+size = 1594394
+blake3 = "586084bb1a0c763815679c040111ce52f98942c3c2f99f70c84d8407eec66a63"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@c8cfb34c05799b4a320003379b328cc2b85ce771:rtw89/rtw8852b_fw-2.bin"
+license = "realtek-rtw89"
+
 [licenses.mediatek]
 file = "LICENSES/mediatek.txt"
 source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@173d4852f468f77039ada8011409efed67caed16:LICENSES/LICENCE.mediatek"
