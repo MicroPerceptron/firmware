@@ -110,3 +110,5 @@ under the vendor terms linked above and mapped in the catalog; moving it to a
 separate repository does not change those terms. Preserve the relevant notices
 when redistributing binaries. The verification tools, CI configuration, and this README are provided under
 [0BSD](LICENSE.tools), which does not apply to vendor firmware or notices.
+
+The [NVIDIA external firmware pins](external/nvidia/README.md) cover operator-supplied files for Nova hardware qualification.
