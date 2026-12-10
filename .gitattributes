@@ -1,4 +1,5 @@
 # Preserve upstream firmware and notice bytes exactly, including line endings.
 *.bin binary
 *.fw binary
+amd/xdna/*.sbin.* binary
 LICENSES/* -text -whitespace
