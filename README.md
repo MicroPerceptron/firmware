@@ -5,9 +5,9 @@ system source. Clone this repository or consume an exact commit as a submodule;
 all catalogued binaries are present in the checkout. No per-vendor fetch step is
 needed, and verification works offline.
 
-The catalog contains seven Intel images pinned by Kore and the Realtek RTL8922AE
-image pinned by Kore PR #936, plus the AMDGPU development set and the Qualcomm
-Adreno microcode described below. The
+The catalog contains nine Intel images pinned by Kore, the MediaTek MT7925 pair,
+and the Realtek RTL8922AE image pinned by Kore PR #936, plus the AMDGPU
+development set and the Qualcomm Adreno microcode described below. The
 layout accepts additional vendors and device families as their firmware is
 reviewed; inclusion does not imply that a consuming driver supports the device.
 
@@ -15,9 +15,12 @@ reviewed; inclusion does not imply that a consuming driver supports the device.
 | --- | --- | --- |
 | Intel NPU (`intel/ivpu`) | VPU 37xx, 40xx, 50xx | [40xx](LICENSES/intel-npu-fork.txt), [37xx / 50xx](LICENSES/intel-npu-upstream.txt) |
 | Intel GPU (`intel/xe`) | MTL / DG2 GuC | [Intel GPU](LICENSES/intel-guc.txt) |
-| Intel GPU (`intel/xe`) | LNL / BMG GuC | [Intel Xe](LICENSES/intel-xe.txt) |
+| Intel GPU (`intel/xe`) | LNL / BMG / PTL GuC | [Intel Xe](LICENSES/intel-xe.txt) |
+| Intel Wi-Fi (`intel/iwlwifi`) | SC MAC + WH RF (BE211), core 107 | [Intel Wi-Fi](LICENSES/intel-iwlwifi.txt) |
+| AMD NPU (`amd/xdna`) | NPU6 firmware 1.1.2.64 | [AMD NPU](LICENSES/amd-amdnpu.txt) |
 | AMD GPU (`amd/amdgpu`) | GC 11/12 and companion PSP / SMU / SDMA development inventory | [AMD](LICENSES/amd-amdgpu.txt) |
 | Qualcomm GPU (`qcom/adreno`) | Adreno X1-45 and X2-85 SQE / GMU / AQE microcode | [Qualcomm](LICENSES/qcom-adreno.txt) with [notices](LICENSES/qcom-notice.txt) |
+| MediaTek Wi-Fi (`mediatek/mt7925`) | MT7925 ROM patch and RAM code | [MediaTek](LICENSES/mediatek.txt) |
 | Realtek Wi-Fi (`realtek/rtw89`) | RTL8922AE format-4 container | [Realtek](LICENSES/realtek-rtw89.txt) |
 
 The Realtek container is stored under the consumer name `rtw8922a_fw.bin`;

@@ -74,6 +74,15 @@ blake3 = "754d4b93ed384895f036dbdd287f245af73c5fed693d72f4c4567df56663d844"
 source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:xe/lnl_guc_70.bin"
 license = "xe"
 
+[firmware.ptl_guc_70]
+vendor = "intel"
+family = "xe"
+file = "intel/xe/ptl_guc_70.bin"
+size = 361280
+blake3 = "7be71ff23564d89f0bde432061e84a696bbc9479172fa0d1ff73f676953bfe0f"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:xe/ptl_guc_70.bin"
+license = "xe"
+
 [firmware.bmg_guc_70]
 vendor = "intel"
 family = "xe"
@@ -82,6 +91,20 @@ size = 377664
 blake3 = "a874000fcec5e786547fe8237e27bf83549b243daf471d853b37d52347642e91"
 source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:xe/bmg_guc_70.bin"
 license = "xe"
+
+[licenses.iwlwifi]
+file = "LICENSES/intel-iwlwifi.txt"
+source = "kernel-firmware/linux-firmware@69e51bb26f3fa3e118dd770f1962a93bed690dc1:LICENSES/LICENCE.iwlwifi_firmware"
+blake3 = "ea3d65f64165aa831d27f610e7f08a303e4bf8ac59d7c765ba0f108eb5061ae5"
+
+[firmware.iwlwifi_sc_a0_wh_b0_c107]
+vendor = "intel"
+family = "iwlwifi"
+file = "intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c107.ucode"
+size = 2138140
+blake3 = "7985f841f2d30ed6a8b87d0483f7c7ba6beacaed909a0505daaea920528cb2c6"
+source = "kernel-firmware/linux-firmware@69e51bb26f3fa3e118dd770f1962a93bed690dc1:intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c107.ucode"
+license = "iwlwifi"
 
 [licenses.realtek-rtw89]
 file = "LICENSES/realtek-rtw89.txt"
@@ -96,6 +119,29 @@ size = 1849226
 blake3 = "5ee618f79406b2de15ee41ae1818ad9ef4c5ca0ba54809a2a654606845ae555a"
 source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:rtw89/rtw8922a_fw-4.bin"
 license = "realtek-rtw89"
+
+[licenses.mediatek]
+file = "LICENSES/mediatek.txt"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@173d4852f468f77039ada8011409efed67caed16:LICENSES/LICENCE.mediatek"
+blake3 = "dc97d70463f4c73e4bb55d81cbd0c7b55937fad1a6ce6d37dc535b40debd6892"
+
+[firmware.mt7925_patch_mcu]
+vendor = "mediatek"
+family = "mt7925"
+file = "mediatek/mt7925/WIFI_MT7925_PATCH_MCU_1_1_hdr.bin"
+size = 188192
+blake3 = "9aea52922074ac58e9920ce5208636afe2a2fa8f53d440eefc4b0c856afd7541"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@173d4852f468f77039ada8011409efed67caed16:mediatek/mt7925/WIFI_MT7925_PATCH_MCU_1_1_hdr.bin"
+license = "mediatek"
+
+[firmware.mt7925_ram_code]
+vendor = "mediatek"
+family = "mt7925"
+file = "mediatek/mt7925/WIFI_RAM_CODE_MT7925_1_1.bin"
+size = 1392088
+blake3 = "22f81e2022f9324296c3eaaf9ff6a38bc7d627f8385bf1fb4270b0f0f3d1943b"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@173d4852f468f77039ada8011409efed67caed16:mediatek/mt7925/WIFI_RAM_CODE_MT7925_1_1.bin"
+license = "mediatek"
 
 [licenses.amdgpu]
 file = "LICENSES/amd-amdgpu.txt"
@@ -1424,6 +1470,20 @@ size = 327424
 blake3 = "a2370afb2095bda6721702714f7784e95d9be5c0ab324a01ea72c0d518bb170c"
 source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:amdgpu/smu_14_0_3_kicker.bin"
 license = "amdgpu"
+
+[licenses.amdnpu]
+file = "LICENSES/amd-amdnpu.txt"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:LICENSE.amdnpu"
+blake3 = "091421dd25f0272d0fe1ddbb4e04a8e0df9bbd36b54105d8f49986fa86fd255c"
+
+[firmware.xdna_npu6]
+vendor = "amd"
+family = "xdna"
+file = "amd/xdna/npu.sbin.1.1.2.64"
+size = 429680
+blake3 = "5af418686696b00e7224b9407949d905c25556c86655dd801e2c1caed239f1ff"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:amdnpu/17f0_10/npu.sbin.1.1.2.64"
+license = "amdnpu"
 
 [licenses.qcom-adreno]
 file = "LICENSES/qcom-adreno.txt"
