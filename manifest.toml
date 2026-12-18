@@ -1484,3 +1484,12 @@ size = 429680
 blake3 = "5af418686696b00e7224b9407949d905c25556c86655dd801e2c1caed239f1ff"
 source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:amdnpu/17f0_10/npu.sbin.1.1.2.64"
 license = "amdnpu"
+
+[firmware.amd_dcn_3_5_dmcub]
+vendor = "amd"
+family = "amdgpu"
+license = "amdgpu"
+file = "amd/amdgpu/dcn_3_5_dmcub.bin"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:amdgpu/dcn_3_5_dmcub.bin"
+size = 511776
+blake3 = "6dc2779237f0e90d99e4f470e111c048cdcab0415f786d3471081d4669e73eb8"
