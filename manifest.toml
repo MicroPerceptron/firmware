@@ -1585,3 +1585,12 @@ blake3 = "61721e0cc7b750ecfd9b60b4b7575399c769ccee0dd3d6286f55fd97f4576d42"
 source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:qcom/gen80100_aqe.fw"
 license = "qcom-adreno"
 notices = ["qcom-notice"]
+
+[firmware.xdna_npu5]
+vendor = "amd"
+family = "xdna"
+file = "amd/xdna/npu.sbin.1.1.2.65"
+size = 429680
+blake3 = "0a0c6a38f158ddc6d63b5063fb4289a3d03131dd7c06001a0b72ecff679e073d"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:amdnpu/17f0_11/npu.sbin.1.1.2.65"
+license = "amdnpu"
