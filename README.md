@@ -5,7 +5,7 @@ system source. Clone this repository or consume an exact commit as a submodule;
 all catalogued binaries are present in the checkout. No per-vendor fetch step is
 needed, and verification works offline.
 
-The catalog contains nine Intel images pinned by Kore, the MediaTek MT7925 pair,
+The catalog contains thirteen Intel images selected for Kore, the MediaTek MT7925 pair,
 and the Realtek RTL8922AE image pinned by Kore PR #936, plus the AMDGPU
 development set and the Qualcomm Adreno microcode described below. The
 layout accepts additional vendors and device families as their firmware is
@@ -16,6 +16,8 @@ reviewed; inclusion does not imply that a consuming driver supports the device.
 | Intel NPU (`intel/ivpu`) | VPU 37xx, 40xx, 50xx | [40xx](LICENSES/intel-npu-fork.txt), [37xx / 50xx](LICENSES/intel-npu-upstream.txt) |
 | Intel GPU (`intel/xe`) | MTL / DG2 GuC | [Intel GPU](LICENSES/intel-guc.txt) |
 | Intel GPU (`intel/xe`) | LNL / BMG / PTL GuC | [Intel Xe](LICENSES/intel-xe.txt) |
+| Intel GPU media (`intel/xe`) | LNL / PTL HuC | [Intel Xe](LICENSES/intel-xe.txt) |
+| Intel display (`intel/xe`) | Xe2_LPD / Xe3_LPD DMC | [Intel i915](LICENSES/intel-i915.txt) |
 | Intel Wi-Fi (`intel/iwlwifi`) | SC MAC + WH RF (BE211), core 107 | [Intel Wi-Fi](LICENSES/intel-iwlwifi.txt) |
 | AMD NPU (`amd/xdna`) | NPU6 firmware 1.1.2.64 | [AMD NPU](LICENSES/amd-amdnpu.txt) |
 | AMD GPU (`amd/amdgpu`) | GC 11/12 and companion PSP / SMU / SDMA development inventory | [AMD](LICENSES/amd-amdgpu.txt) |
@@ -26,6 +28,27 @@ reviewed; inclusion does not imply that a consuming driver supports the device.
 The Realtek container is stored under the consumer name `rtw8922a_fw.bin`;
 its upstream name is `rtw8922a_fw-4.bin`. It does not contain a cut-A image.
 The catalog preserves PR #936's exact selected pin, not its commented fallback.
+
+## Intel graphics firmware
+
+The images Kore's Xe2 and Xe3 graphics work needs beside the GuC, from the same
+linux-firmware commit as the LNL and PTL GuC images
+(`fb0889c0d3dec1e10a9a593a2602e832a752cd2f`):
+
+| Image | Hardware | Version | What needs it |
+| --- | --- | --- | --- |
+| `lnl_huc.bin` | Lunar Lake media GT | 9.4.13 | Bitrate control in low-power (VDEnc) video encoding |
+| `ptl_huc.bin` | Panther Lake media GT | 10.3.3 | The same |
+| `xe2lpd_dmc.bin` | Lunar Lake display | 2.29 | Display low-power states (DC5/DC6) |
+| `xe3lpd_dmc.bin` | Panther Lake display | 2.34 | The same |
+
+Texture sampling, ray tracing, 3D rendering and compute need no image beyond the
+GuC. The DMC images are published under upstream's `i915/` directory; they are
+stored here with the rest of the GPU family.
+
+Left out: the GSC images (`lnl_gsc_1.bin`, `ptl_gsc_1.bin`), which serve
+protected content and HDCP, and Battlemage's HuC and DMC. Kore has no consumer
+for either.
 
 ## AMDGPU development inventory
 
