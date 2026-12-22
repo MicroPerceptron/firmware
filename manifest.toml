@@ -92,6 +92,47 @@ blake3 = "a874000fcec5e786547fe8237e27bf83549b243daf471d853b37d52347642e91"
 source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:xe/bmg_guc_70.bin"
 license = "xe"
 
+[licenses.i915]
+file = "LICENSES/intel-i915.txt"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:LICENSE.i915"
+blake3 = "d5f424b1d943b7bee2bbc27bdc7ae00a88cdae237af0ab25c5dee7a45bf32ca9"
+
+[firmware.lnl_huc]
+vendor = "intel"
+family = "xe"
+file = "intel/xe/lnl_huc.bin"
+size = 643072
+blake3 = "f846c5715b981c1ccb2942b1d3cf3f0a8362fd6e646e8a6c3bc786d1a212e52f"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:xe/lnl_huc.bin"
+license = "xe"
+
+[firmware.ptl_huc]
+vendor = "intel"
+family = "xe"
+file = "intel/xe/ptl_huc.bin"
+size = 651264
+blake3 = "cee8116394ecc649d3c1e9e180af0b56a95972c5687f6e0ec9a27cdc3d5ae07f"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:xe/ptl_huc.bin"
+license = "xe"
+
+[firmware.xe2lpd_dmc]
+vendor = "intel"
+family = "xe"
+file = "intel/xe/xe2lpd_dmc.bin"
+size = 60448
+blake3 = "1d3893f8a88b1580f8c3b130b74b12fc82853a59c9e8d2b1c310dc4d9afa5ed1"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:i915/xe2lpd_dmc.bin"
+license = "i915"
+
+[firmware.xe3lpd_dmc]
+vendor = "intel"
+family = "xe"
+file = "intel/xe/xe3lpd_dmc.bin"
+size = 95432
+blake3 = "54905aa15b0f01622134d7617be684c7a41e45fbc2aea81096560ebf19528d96"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:i915/xe3lpd_dmc.bin"
+license = "i915"
+
 [licenses.iwlwifi]
 file = "LICENSES/intel-iwlwifi.txt"
 source = "kernel-firmware/linux-firmware@69e51bb26f3fa3e118dd770f1962a93bed690dc1:LICENSES/LICENCE.iwlwifi_firmware"
