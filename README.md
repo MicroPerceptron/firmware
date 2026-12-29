@@ -6,7 +6,7 @@ all catalogued binaries are present in the checkout. No per-vendor fetch step is
 needed, and verification works offline.
 
 The catalog contains thirteen Intel images selected for Kore, the MediaTek MT7925 pair,
-and the Realtek RTL8922AE image pinned by Kore PR #936, plus the AMDGPU
+the Realtek RTL8922AE image pinned by Kore PR #936 and the RTL8852BE image, plus the AMDGPU
 development set and the Qualcomm Adreno microcode described below. The
 layout accepts additional vendors and device families as their firmware is
 reviewed; inclusion does not imply that a consuming driver supports the device.
@@ -23,7 +23,7 @@ reviewed; inclusion does not imply that a consuming driver supports the device.
 | AMD GPU (`amd/amdgpu`) | GC 11/12 and companion PSP / SMU / SDMA development inventory | [AMD](LICENSES/amd-amdgpu.txt) |
 | Qualcomm GPU (`qcom/adreno`) | Adreno X1-45 and X2-85 SQE / GMU / AQE microcode | [Qualcomm](LICENSES/qcom-adreno.txt) with [notices](LICENSES/qcom-notice.txt) |
 | MediaTek Wi-Fi (`mediatek/mt7925`) | MT7925 ROM patch and RAM code | [MediaTek](LICENSES/mediatek.txt) |
-| Realtek Wi-Fi (`realtek/rtw89`) | RTL8922AE format-4 container | [Realtek](LICENSES/realtek-rtw89.txt) |
+| Realtek Wi-Fi (`realtek/rtw89`) | RTL8922AE format-4 container, RTL8852BE 0.29.29.19 | [Realtek](LICENSES/realtek-rtw89.txt) |
 
 The Realtek container is stored under the consumer name `rtw8922a_fw.bin`;
 its upstream name is `rtw8922a_fw-4.bin`. It does not contain a cut-A image.
