@@ -92,6 +92,47 @@ blake3 = "a874000fcec5e786547fe8237e27bf83549b243daf471d853b37d52347642e91"
 source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:xe/bmg_guc_70.bin"
 license = "xe"
 
+[licenses.i915]
+file = "LICENSES/intel-i915.txt"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:LICENSE.i915"
+blake3 = "d5f424b1d943b7bee2bbc27bdc7ae00a88cdae237af0ab25c5dee7a45bf32ca9"
+
+[firmware.lnl_huc]
+vendor = "intel"
+family = "xe"
+file = "intel/xe/lnl_huc.bin"
+size = 643072
+blake3 = "f846c5715b981c1ccb2942b1d3cf3f0a8362fd6e646e8a6c3bc786d1a212e52f"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:xe/lnl_huc.bin"
+license = "xe"
+
+[firmware.ptl_huc]
+vendor = "intel"
+family = "xe"
+file = "intel/xe/ptl_huc.bin"
+size = 651264
+blake3 = "cee8116394ecc649d3c1e9e180af0b56a95972c5687f6e0ec9a27cdc3d5ae07f"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:xe/ptl_huc.bin"
+license = "xe"
+
+[firmware.xe2lpd_dmc]
+vendor = "intel"
+family = "xe"
+file = "intel/xe/xe2lpd_dmc.bin"
+size = 60448
+blake3 = "1d3893f8a88b1580f8c3b130b74b12fc82853a59c9e8d2b1c310dc4d9afa5ed1"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:i915/xe2lpd_dmc.bin"
+license = "i915"
+
+[firmware.xe3lpd_dmc]
+vendor = "intel"
+family = "xe"
+file = "intel/xe/xe3lpd_dmc.bin"
+size = 95432
+blake3 = "54905aa15b0f01622134d7617be684c7a41e45fbc2aea81096560ebf19528d96"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:i915/xe3lpd_dmc.bin"
+license = "i915"
+
 [licenses.iwlwifi]
 file = "LICENSES/intel-iwlwifi.txt"
 source = "kernel-firmware/linux-firmware@69e51bb26f3fa3e118dd770f1962a93bed690dc1:LICENSES/LICENCE.iwlwifi_firmware"
@@ -118,6 +159,15 @@ file = "realtek/rtw89/rtw8922a_fw.bin"
 size = 1849226
 blake3 = "5ee618f79406b2de15ee41ae1818ad9ef4c5ca0ba54809a2a654606845ae555a"
 source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:rtw89/rtw8922a_fw-4.bin"
+license = "realtek-rtw89"
+
+[firmware.rtw8852b_fw]
+vendor = "realtek"
+family = "rtw89"
+file = "realtek/rtw89/rtw8852b_fw.bin"
+size = 1594394
+blake3 = "586084bb1a0c763815679c040111ce52f98942c3c2f99f70c84d8407eec66a63"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@c8cfb34c05799b4a320003379b328cc2b85ce771:rtw89/rtw8852b_fw-2.bin"
 license = "realtek-rtw89"
 
 [licenses.mediatek]
@@ -1511,3 +1561,72 @@ file = "amd/amdgpu/dcn_3_6_dmcub.bin"
 source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:amdgpu/dcn_3_6_dmcub.bin"
 size = 525088
 blake3 = "645b414a4e70dcf0d2808dd2dd79674fe94ad2cd25a620ccc9c2781c7e3143a3"
+
+[licenses.qcom-adreno]
+file = "LICENSES/qcom-adreno.txt"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:LICENSE.qcom"
+blake3 = "36c402e893d3ed5c0afd6eb54a5c5be36633cc2f49f72e8f50bd3aed5cc60508"
+
+[licenses.qcom-notice]
+file = "LICENSES/qcom-notice.txt"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:qcom/NOTICE.txt"
+blake3 = "0399cc9615048b0c327af0a4569a7afbb68074e0760eacc61e1b8d5a00d74eef"
+
+[firmware.qcom_gen71500_sqe]
+vendor = "qcom"
+family = "adreno"
+file = "qcom/adreno/gen71500_sqe.fw"
+size = 67348
+blake3 = "5d591ca5445d92089a7d0180d30ea4187a48f4ba336f783850510a97262d2d03"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:qcom/gen71500_sqe.fw"
+license = "qcom-adreno"
+notices = ["qcom-notice"]
+
+[firmware.qcom_gen71500_gmu]
+vendor = "qcom"
+family = "adreno"
+file = "qcom/adreno/gen71500_gmu.bin"
+size = 80268
+blake3 = "1bfea4508b9cddbfd4c515d5bbc7403069e558e8f169906ac7447e34c45d2cc4"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:qcom/gen71500_gmu.bin"
+license = "qcom-adreno"
+notices = ["qcom-notice"]
+
+[firmware.qcom_gen80100_sqe]
+vendor = "qcom"
+family = "adreno"
+file = "qcom/adreno/gen80100_sqe.fw"
+size = 119828
+blake3 = "5ba4e3ef13817738e53d177a94dd35579e3ca71ba46c69422d5830cd50bc7c64"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:qcom/gen80100_sqe.fw"
+license = "qcom-adreno"
+notices = ["qcom-notice"]
+
+[firmware.qcom_gen80100_gmu]
+vendor = "qcom"
+family = "adreno"
+file = "qcom/adreno/gen80100_gmu.bin"
+size = 117596
+blake3 = "e6cb58d470208182a77962dc8c9b53768c7c87422d739370c243d102ac9e19b8"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:qcom/gen80100_gmu.bin"
+license = "qcom-adreno"
+notices = ["qcom-notice"]
+
+[firmware.qcom_gen80100_aqe]
+vendor = "qcom"
+family = "adreno"
+file = "qcom/adreno/gen80100_aqe.fw"
+size = 31940
+blake3 = "61721e0cc7b750ecfd9b60b4b7575399c769ccee0dd3d6286f55fd97f4576d42"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:qcom/gen80100_aqe.fw"
+license = "qcom-adreno"
+notices = ["qcom-notice"]
+
+[firmware.xdna_npu5]
+vendor = "amd"
+family = "xdna"
+file = "amd/xdna/npu.sbin.1.1.2.65"
+size = 429680
+blake3 = "0a0c6a38f158ddc6d63b5063fb4289a3d03131dd7c06001a0b72ecff679e073d"
+source = "kernelorg-mirror/linux_kernel_git_firmware_linux-firmware@fb0889c0d3dec1e10a9a593a2602e832a752cd2f:amdnpu/17f0_11/npu.sbin.1.1.2.65"
+license = "amdnpu"
